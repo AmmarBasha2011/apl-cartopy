@@ -1,0 +1,18 @@
+{
+  "name": "cartopy",
+  "version": "1.0.0",
+  "title": "مكتبة cartopy للغة APL",
+  "description": "خرائط علمية. كلمات عربية للغة APL تلف حزمة cartopy.",
+  "entry": "cartopy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cartopy"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cartopy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cartopy"
+}
